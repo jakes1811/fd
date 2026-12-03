@@ -1,0 +1,147 @@
+JAYASHRI K
+
+Synopsis
+
+Software Developer with a B.Tech background in Artificial Intelligence and Data Science and hands-on experience in developing full-stack applications, AI-powered solutions, and data-driven systems. Skilled in Python, React.js, FastAPI, SQL, Machine Learning, and data engineering technologies. Experienced in building RESTful APIs, integrating databases, developing interactive dashboards, and implementing AI/ML workflows. Passionate about solving real-world problems through technology, with strong analytical, problem-solving, and continuous learning abilities.
+
+EXPERIENCE SUMMARY
+
+- Hands-on experience in developing full-stack applications using Python, React.js, JavaScript, FastAPI, and SQL.
+- Experienced in designing, developing, and integrating RESTful APIs, implementing backend business logic, validation, and database connectivity.
+- Strong foundation in Machine Learning and Deep Learning, including model development, training, evaluation, and deployment-oriented workflows.
+- Experience working with data engineering technologies, including Apache Kafka, Apache Spark, data processing pipelines, and PostgreSQL.
+- Proficient in developing interactive dashboards and data visualizations using Power BI, Streamlit, Matplotlib, and Plotly.
+- Familiar with Git, GitHub, VS Code, Google Colab, and software development practices, with strong debugging and analytical skills.
+
+TECHNICAL SKILLS
+
+Programming Languages
+Python, SQL, JavaScript
+
+Frontend Technologies
+HTML, CSS, React.js, Tailwind CSS
+
+Backend Technologies
+FastAPI, RESTful APIs
+
+Database Technologies
+MySQL, PostgreSQL, SQLite
+
+AI & Machine Learning
+Machine Learning, Deep Learning, TensorFlow, Keras, Scikit-learn, NLP, OpenCV, MobileNetV2
+
+Data Engineering
+Apache Kafka, Apache Spark, PySpark, Pandas
+
+Data Visualization
+Power BI, Streamlit, Matplotlib, Seaborn, Plotly
+
+Tools & Platforms
+Git, GitHub, VS Code, Postman, Google Colab, Jupyter Notebook
+
+QUALIFICATION
+
+Degree| Institute| Year
+B.Tech – Artificial Intelligence and Data Science| Velammal Institute of Technology, Tamil Nadu| 2026
+HSC – Grade 12| Leo Matriculation Higher Secondary School, Chennai| 2022
+SSLC – Grade 10| Leo Matriculation Higher Secondary School, Chennai| 2020
+
+CGPA: 8.50/10
+
+---
+
+PROJECT DETAILS
+
+Project 1: FinTel – Real-Time Financial News & Market Streaming Pipeline
+
+Role: Team Member – Data Engineering & Dashboard Development
+
+Environment: Python, VS Code
+
+Technologies: Apache Kafka, Apache Spark, Python, PostgreSQL, Streamlit, YFinance
+
+Description:
+
+Developed a real-time financial data processing pipeline that integrates stock market information and financial news to provide insights into market movements and sentiment. Implemented market ticker ingestion, data publishing through Kafka, and Silver-layer processing for validation, standardization, and deduplication. Integrated processed data into PostgreSQL through the Gold layer and developed an interactive Streamlit dashboard to visualize stock metrics, news sentiment, and market trends.
+
+Roles & Responsibilities:
+
+- Implemented stock market data ingestion using YFinance and configured periodic price polling.
+- Developed market tick publishing mechanisms using Apache Kafka.
+- Implemented Silver-layer processing for data validation, standardization, and duplicate handling.
+- Integrated processed market and news analytics into PostgreSQL.
+- Contributed to the development of interactive financial dashboards using Streamlit.
+
+Project 2: AI Disruption Orchestrator
+
+Role: AI & Backend Developer
+
+Technologies: Python, FastAPI, Generative AI, React.js, REST APIs
+
+Description:
+
+Developed an AI-powered disruption management system designed to identify infrastructure disruptions, analyse their cascading impact, and generate recovery recommendations. The system supports operational decision-making by providing contextual explanations and recovery plans through an interactive dashboard.
+
+Roles & Responsibilities:
+
+- Developed backend services and REST API integrations.
+- Integrated Generative AI using Groq and Google Gemini for contextual explanations and summaries.
+- Implemented disruption analysis and recovery recommendation workflows.
+- Contributed to the frontend and backend integration for operational dashboards.
+
+Project 3: AI Prior Authorization Automation Assistant
+
+Role: Full-Stack Developer
+
+Technologies: Python, FastAPI, React.js, TypeScript, PostgreSQL, Azure OpenAI
+
+Description:
+
+Developed an AI-powered healthcare workflow automation application to streamline prior authorization processes. Integrated document processing, OCR, and AI-based clinical information analysis to assist in evaluating authorization requirements and managing patient documentation.
+
+Roles & Responsibilities:
+
+- Developed backend APIs using FastAPI and Python.
+- Designed database models and integrated PostgreSQL.
+- Built frontend components using React.js and TypeScript.
+- Integrated OCR and Azure OpenAI for document extraction and clinical analysis.
+
+---
+
+INTERNSHIP EXPERIENCE
+
+Machine Learning Intern – Prodigy Infotech
+
+July 2024 – August 2024
+
+- Worked on machine learning tasks involving data preprocessing, model development, and evaluation.
+- Applied Python and Scikit-learn for data analysis and predictive modelling.
+
+Data Analyst Intern – Null Class
+
+November 2024 – December 2024
+
+- Developed a Twitter Analytics Dashboard using Power BI.
+- Performed data analysis and visualization to generate meaningful insights.
+- Created interactive reports to present analytical findings.
+
+---
+
+ACHIEVEMENTS
+
+- Secured 2nd Prize in AIDEATHON, an AI-focused project competition.
+- Recognized as a Top Performer in Neocodeathon.
+- Solved 4,900+ programming problems on SkillRack, achieving Rank 25.
+- Selected as a Finalist in Women Only Hackathon 2023.
+- Secured AIR 28 in Women’s Coding Championship 2023.
+- Won multiple intra-department project competitions.
+
+---
+
+PERSONAL DETAILS
+
+Name: Jayashri K
+Email: [Your professional email]
+Mobile: [Your mobile number]
+Location: Chennai, Tamil Nadu, India
+Nationality: Indian
