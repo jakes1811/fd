@@ -145,3 +145,47 @@ Email: [Your professional email]
 Mobile: [Your mobile number]
 Location: Chennai, Tamil Nadu, India
 Nationality: Indian
+
+
+
+
+
+
+
+
+Here is the resume-ready project description for your Stock Portfolio Management System, following the exact format of the Naveen C resume.
+
+### Project Details
+
+Project Name: Stock Portfolio Management System
+
+Role: Full Stack Developer / Team Member
+
+Environment: VS Code
+
+Technology: Python, FastAPI, React.js, JavaScript, PostgreSQL
+
+Tools Used: VS Code, Git, GitHub, Postman, YFinance
+
+Description:
+
+Developed a Stock Portfolio Management System designed to help fund managers create, manage, and monitor investment portfolios. The application enables portfolio creation, stock selection, investment allocation, holdings management, and portfolio performance tracking. Integrated market price data using YFinance to monitor stock prices and calculate portfolio performance. Implemented allocation-based portfolio management and rebalancing logic to identify deviations from predefined investment strategies and generate alerts. Developed interactive frontend components, backend APIs, and PostgreSQL database integration to support portfolio management operations.
+
+Roles & Responsibilities:
+
+* Developed frontend components using React.js to provide an interactive interface for portfolio creation, management, and monitoring.
+
+* Developed backend REST APIs using Python and FastAPI to handle portfolio operations, stock management, and holdings-related functionalities.
+
+* Designed and integrated PostgreSQL database tables for portfolio, security master, benchmark master, asset classes, market prices, and portfolio holdings.
+
+* Integrated YFinance API to fetch historical and market price data for stock price monitoring and portfolio valuation.
+
+* Implemented investment allocation and portfolio rebalancing logic based on predefined allocation percentages.
+
+* Worked on portfolio performance tracking, stock-level analysis, and alerts for allocation deviations.
+
+* Integrated frontend components with backend APIs to support end-to-end portfolio management workflows.
+
+My suggestion: Use this project description in your Hexaware internal resume. It demonstrates your experience across frontend development, backend API development, database management, and financial data integration.
+
